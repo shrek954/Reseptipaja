@@ -9,8 +9,9 @@ import {
 } from 'firebase/firestore'
 
 import { auth, db } from './firebase'
-import LoginForm from './LoginForm'
-import RecipeCard from './RecipeCard'
+import LoginForm from './LoginForm.jsx'
+import RecipeCard from './RecipeCard.jsx'
+import Report from './Report.jsx'
 import './App.css'
 
 function App() {
@@ -163,6 +164,10 @@ function App() {
             Suosikit
           </button>
 
+          <button onClick={() => setSivu('raportti')}>
+  Raportti
+</button>
+
           {!authLataa && (
             kayttaja ? (
               <button onClick={kirjauduUlos}>
@@ -263,6 +268,7 @@ function App() {
           )
         )}
       </main>
+      {sivu === 'raportti' && <Report />}
 
       <footer>
         <p>Reseptipaja | Harjoitustyö 2026</p>
