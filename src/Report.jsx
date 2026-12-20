@@ -1,159 +1,101 @@
 function Report() {
   return (
     <section className="raportti">
-      <h2>Reseptipaja - Harjoitustyön raportti</h2>
+      <h2>Reseptipaja - Harjoitustyö</h2>
 
-      <h3>1. Harjoitustyön esittely</h3>
+      <h3>Responsiivisuus eri kokoisilla näytöillä</h3>
+
       <p>
-        Harjoitustyössäni toteutin Reseptipaja-nimisen
-        verkkosivuston, jonka tarkoituksena on auttaa
-        käyttäjää löytämään uusia ruokaideoita.
-        Sivustolla voi hakea satunnaisia reseptejä,
-        tarkastella ainesosia ja valmistusohjeita
-        sekä tallentaa omia suosikkireseptejä.
-      </p>
-      <p>
-        Halusin tehdä sivustosta mahdollisimman
-        yksinkertaisen ja helppokäyttöisen.
+        Reseptipajan ulkoasu on toteutettu CSS:n avulla.
+        Sivustolla on käytetty media query -määrityksiä,
+        jotta sisältö mukautuu myös pienemmille näytöille.
       </p>
 
-      <h3>2. Käytetyt teknologiat</h3>
       <p>
-        Sivusto on toteutettu Reactilla, JavaScriptillä,
-        HTML:llä ja CSS:llä. Projektin kehittämisessä
-        käytin Viteä.
+        Responsiivisuutta testataan tietokoneella ja
+        mobiililaitteen näyttökoossa. Testauksessa
+        tarkistetaan navigointi, tekstien luettavuus
+        ja reseptikuvien skaalautuminen.
       </p>
+
+      <p>
+        <strong>Testitulokset:</strong> Lisätään testauksen jälkeen.
+      </p>
+
+      <h3>Toimivuus eri selaimilla</h3>
+
+      <p>
+        Reseptipajan toimivuutta testataan eri selaimilla.
+        Testauksessa tarkistetaan sivuston navigointi,
+        reseptihaku, kirjautuminen sekä suosikkireseptien
+        tallentaminen ja poistaminen.
+      </p>
+
+      <p>
+        <strong>Testitulokset:</strong> Lisätään testauksen jälkeen.
+      </p>
+
+      <h3>Sivujen latautumisaika</h3>
+
+      <p>
+        Sivuston latausnopeutta mitataan Google
+        PageSpeed Insights -työkalulla.
+        Mittaukset tehdään mobiili- ja tietokonenäkymässä.
+      </p>
+
+      <p>
+        Tulosten perusteella arvioidaan,
+        tarvitseeko sivuston suorituskykyä parantaa
+        esimerkiksi kuvien kokoa pienentämällä.
+      </p>
+
+      <p>
+        <strong>Testitulokset:</strong> Lisätään testauksen jälkeen.
+      </p>
+
+      <h3>Käytetyt teknologiat</h3>
+
+      <p>
+        Reseptipaja on toteutettu Reactilla,
+        JavaScriptillä, HTML:llä ja CSS:llä.
+      </p>
+
       <p>
         Reseptit haetaan TheMealDB-palvelun
-        REST-rajapinnasta fetch-funktiolla.
-        Kirjautuminen on toteutettu Firebase
-        Authenticationilla ja suosikkireseptit
+        REST-rajapinnasta. Kirjautuminen on toteutettu
+        Firebase Authenticationilla ja suosikkireseptit
         tallennetaan Firestore-tietokantaan.
       </p>
+
       <p>
         Sivusto on julkaistu GitHub Pagesissa.
       </p>
 
-      <h3>3. Sivuston toiminnallisuus</h3>
+      <h3>Yhteenveto</h3>
+
       <p>
-        Reseptipajassa on etusivu, reseptihaku,
-        suosikit ja kirjautuminen.
-        Käyttäjä voi hakea satunnaisia reseptejä
-        ja tarkastella niiden tietoja.
-      </p>
-      <p>
-        Kirjautunut käyttäjä voi tallentaa
-        suosikkireseptejä ja poistaa niitä.
-        Tallennetut reseptit säilyvät myös
-        sivun päivittämisen jälkeen.
-      </p>
-      <p>
-        Reseptit ovat englanninkielisiä,
-        koska tiedot haetaan TheMealDB-palvelusta.
+        Reseptipaja on yksinkertainen ruokasivusto,
+        jossa käyttäjä voi hakea satunnaisia reseptejä
+        ja tallentaa suosikkejaan.
       </p>
 
-      <h3>4. Käytettävyys ja saavutettavuus</h3>
       <p>
-        Sivuston suunnittelussa pyrin huomioimaan
-        Nielsenin käytettävyysheuristiikat
-        ja WCAG-saavutettavuusohjeet.
-      </p>
-      <p>
-        Navigointi on yhtenäinen kaikilla sivuilla.
-        Painikkeet on nimetty selkeästi ja
-        käyttäjälle näytetään ilmoituksia
-        esimerkiksi lataamisesta ja virhetilanteista.
-      </p>
-      <p>
-        Saavutettavuuden testitulokset
-        täydennetään testauksen jälkeen.
+        Sivustolla on yhtenäinen vihreä ulkoasu
+        ja selkeä navigointi. Toteutuksessa on pyritty
+        huomioimaan käytettävyys ja saavutettavuus.
       </p>
 
-      <h3>5. Responsiivisuus</h3>
       <p>
-        Sivuston ulkoasussa on käytetty CSS:n
-        media query -määrityksiä, joiden avulla
-        sisältö mukautuu pienemmille näytöille.
-      </p>
-      <p>
-        Responsiivisuutta testataan tietokoneen
-        ja puhelimen näyttökoossa.
-      </p>
-      <p>
-        Testitulokset täydennetään myöhemmin.
+        Harjoitustyössä hyödynsin kurssilla opittuja
+        teknologioita. Sain myös tekoälyltä apua
+        koodin muodostamiseen ja toteutuksen ohjeistukseen.
+        Testasin sivuston toimintoja itse.
       </p>
 
-      <h3>6. Toimivuus eri selaimilla</h3>
       <p>
-        Sivuston toimivuus tarkistetaan
-        eri selaimilla. Testauksessa tarkistetaan
-        navigointi, reseptihaku, kirjautuminen
-        ja suosikkien tallentaminen.
-      </p>
-      <p>
-        Käytetyt selaimet ja testitulokset
-        täydennetään testauksen jälkeen.
-      </p>
-
-      <h3>7. Sivuston latausnopeus</h3>
-      <p>
-        Sivuston latausnopeutta arvioidaan
-        Google PageSpeed Insights -työkalulla.
-        Testauksessa tarkastellaan sekä
-        mobiili- että tietokonenäkymää.
-      </p>
-      <p>
-        Mittaustulokset ja mahdolliset
-        kehityskohteet täydennetään myöhemmin.
-      </p>
-
-      <h3>8. Firebase ja Firestore</h3>
-      <p>
-        Firebase Authenticationin avulla käyttäjä
-        voi kirjautua sisään sähköpostiosoitteella
-        ja salasanalla.
-      </p>
-      <p>
-        Firestore-tietokantaan tallennetaan
-        käyttäjän suosikkireseptit.
-        Testasin kirjautumista sekä reseptien
-        tallentamista ja poistamista.
-        Nämä toiminnot toimivat testauksessani.
-      </p>
-
-      <h3>9. Työskentely ja oppiminen</h3>
-      <p>
-        Reseptipajan tekemisessä hyödynsin
-        kurssilla oppimiani asioita.
-        Harjoittelin React-komponenttien rakentamista,
-        REST-rajapinnan käyttöä sekä kirjautumisen
-        ja tietokannan yhdistämistä sivustoon.
-      </p>
-      <p>
-        Sain tekoälyltä apua toteutuksen eri vaiheisiin,
-        erityisesti koodin muodostamiseen.
-        Kokeilin toimintoja käytännössä ja
-        tarkistin niiden toimivuuden itse.
-      </p>
-
-      <h3>10. Yhteenveto</h3>
-      <p>
-        Reseptipajan toteuttaminen auttoi minua
-        harjoittelemaan kurssilla opittuja asioita.
-        Opin lisää React-sovelluksen rakentamisesta,
-        REST-rajapinnan käyttämisestä sekä
-        Firebase Authenticationin ja Firestoren
-        yhdistämisestä verkkosivustoon.
-      </p>
-      <p>
-        Sivustosta tuli tarkoituksella yksinkertainen,
-        jotta sen rakenne ja toiminta ovat helposti
-        ymmärrettäviä.
-      </p>
-      <p>
-        Jatkossa sivustoa voisi kehittää esimerkiksi
-        lisäämällä mahdollisuuden hakea reseptejä
-        nimellä tai kategorialla.
+        Sivuston keskeiset toiminnot, kuten reseptihaku,
+        kirjautuminen ja suosikkien tallentaminen,
+        ovat toimineet omissa testeissäni.
       </p>
     </section>
   )
