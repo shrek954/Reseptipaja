@@ -4,6 +4,8 @@
   flex-direction: column;
 }
 
+/* Yläpalkki */
+
 header {
   background-color: #2e7d32;
   color: white;
@@ -16,12 +18,16 @@ header h1 {
   margin: 0 0 15px;
 }
 
+/* Navigointi */
+
 nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
 }
+
+/* Painikkeet */
 
 button {
   padding: 10px 15px;
@@ -48,6 +54,8 @@ button:disabled {
   cursor: not-allowed;
 }
 
+/* Pääsisältö */
+
 main {
   flex: 1;
   width: 100%;
@@ -63,6 +71,8 @@ section {
   border-radius: 10px;
 }
 
+/* Reseptin kuva */
+
 .reseptikuva {
   width: 100%;
   max-width: 350px;
@@ -70,6 +80,8 @@ section {
   border-radius: 10px;
   margin-top: 20px;
 }
+
+/* Reseptin sisältö */
 
 article {
   margin-top: 30px;
@@ -97,6 +109,8 @@ article {
   overflow-wrap: anywhere;
 }
 
+/* Lomakkeet */
+
 form {
   display: flex;
   flex-direction: column;
@@ -116,11 +130,15 @@ label {
   text-align: left;
 }
 
+/* Suosikit */
+
 .suosikki {
   border-bottom: 2px solid #ddd;
   padding-bottom: 30px;
   margin-bottom: 30px;
 }
+
+/* Alapalkki */
 
 footer {
   background-color: #2e7d32;
@@ -129,20 +147,7 @@ footer {
   padding: 10px;
 }
 
-@media (max-width: 600px) {
-  main {
-    padding: 20px 10px;
-  }
-
-  section {
-    padding: 20px 15px;
-  }
-
-  nav button {
-    font-size: 14px;
-  }
-
-  /* Harjoitustyön raportti */
+/* Harjoitustyön raportti */
 
 .raportti {
   text-align: left;
@@ -163,4 +168,47 @@ footer {
 .raportti p {
   margin-bottom: 15px;
 }
+
+/* Raportin testikuvat */
+
+.raportti-kuva {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+
+/* Kuvien asettelu */
+
+.raportti figure {
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* Kuvatekstit */
+
+.raportti figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsiivisuus mobiililaitteilla */
+
+@media (max-width: 600px) {
+
+  main {
+    padding: 20px 10px;
+  }
+
+  section {
+    padding: 20px 15px;
+  }
+
+  nav button {
+    font-size: 14px;
+  }
+
 }
